@@ -1,13 +1,13 @@
 {
-  "version": "1.4.3",
-  "build": 83,
-  "commit": "027e3a5",
+  "version": "1.4.4",
+  "build": 85,
+  "commit": "f5646da",
   "display": "v1.4",
-  "buildDisplay": "Build 83 (027e3a5)",
-  "fullDisplay": "v1.4\nBuild 83 (027e3a5)",
+  "buildDisplay": "Build 85 (f5646da)",
+  "fullDisplay": "v1.4\nBuild 85 (f5646da)",
   "releaseDate": "2026-12-08",
-  "changelog": "Official Release v1.4.3: Dynamic PC local-timezone dates across transactions, attendance & exports, plus complete Supabase setup guide & SQL GRANT permissions.",
-  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.3/app.asar",
-  "sha256": "7a38c409ca68dde66d77d21ceaa745587c59fe63b8b888a347ca219a85a01bec",
-  "signature": "vMi6ggnPUY2o0xok3dOUMUihqVCT/ozWL1M2LVzjvpVILapQMeOGx4wQYwPrhADY7pkTZhQb9UuCrLShwKsGCg=="
+  "changelog": "Official Release v1.4.4: Added Display Scale & Screen Size controls (65%-150%) under Settings for low-resolution displays, adaptive min window bounds, and print-safe 100% zoom handling.",
+  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.4/app.asar",
+  "sha256": "8079bae9ff14cef97338d53c25337650fc36c307a3c66c46dad499a73df26e52",
+  "signature": "opFpCcoxqQsjE9Fw6irDXnXW7s0PrkMJ2VULjziLFqbqbnRt03W//gtNR7jFPlm18Drpm/Dm3SwVJfBQnJZNBA=="
 }
