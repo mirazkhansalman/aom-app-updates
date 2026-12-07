@@ -1,13 +1,13 @@
 {
-  "version": "1.4.2",
-  "build": 81,
-  "commit": "8e0edc1",
+  "version": "1.4.3",
+  "build": 83,
+  "commit": "027e3a5",
   "display": "v1.4",
-  "buildDisplay": "Build 81 (8e0edc1)",
-  "fullDisplay": "v1.4\nBuild 81 (8e0edc1)",
-  "releaseDate": "2026-11-20",
-  "changelog": "Official Release v1.4 (Build 79): Automatic OS-level hidden attribute for User_Data folder on Windows & macOS, retaining unhidden access to internal records.",
-  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.2/app.asar",
-  "sha256": "f4b71ab62052b53e8448951b5b19f394bc79a46bb10f24dd03ca1d102bde5a6e",
-  "signature": "+skzlu6WAa6fxFIoWVpX3DaeODlxzq2PFPSG/fzdr8jeBQkJDePhOxBKHumg6iDycM5bg/EGMshcZ0KK0gRdDw=="
+  "buildDisplay": "Build 83 (027e3a5)",
+  "fullDisplay": "v1.4\nBuild 83 (027e3a5)",
+  "releaseDate": "2026-12-08",
+  "changelog": "Official Release v1.4.3: Dynamic PC local-timezone dates across transactions, attendance & exports, plus complete Supabase setup guide & SQL GRANT permissions.",
+  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.3/app.asar",
+  "sha256": "7a38c409ca68dde66d77d21ceaa745587c59fe63b8b888a347ca219a85a01bec",
+  "signature": "vMi6ggnPUY2o0xok3dOUMUihqVCT/ozWL1M2LVzjvpVILapQMeOGx4wQYwPrhADY7pkTZhQb9UuCrLShwKsGCg=="
 }
