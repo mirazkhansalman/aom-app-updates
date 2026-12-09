@@ -3,8 +3,8 @@
 Official public distribution and cryptographically verified auto-update repository for **AOM (Application for Office Management)** desktop applications.
 
 ## Latest Version
-- **Version:** `v1.4.4` (Build 85)
-- **Release Date:** December 8, 2026
+- **Version:** `v1.4.5` (Build 87)
+- **Release Date:** December 9, 2026
 - **Architecture:** Electron Multi-Platform Desktop (Windows / macOS)
 - **Security:** Ed25519 Asymmetric Digital Signature Verification + SHA-256 Checksum
 - **Status:** Public In-App Auto-Update Channel (Active & Branch-Protected)

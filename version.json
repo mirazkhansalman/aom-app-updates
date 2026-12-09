@@ -1,13 +1,13 @@
 {
-  "version": "1.4.4",
-  "build": 85,
-  "commit": "f5646da",
+  "version": "1.4.5",
+  "build": 87,
+  "commit": "6104d13",
   "display": "v1.4",
-  "buildDisplay": "Build 85 (f5646da)",
-  "fullDisplay": "v1.4\nBuild 85 (f5646da)",
-  "releaseDate": "2026-12-08",
-  "changelog": "Official Release v1.4.4: Added Display Scale & Screen Size controls (65%-150%) under Settings for low-resolution displays, adaptive min window bounds, and print-safe 100% zoom handling.",
-  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.4/app.asar",
-  "sha256": "8079bae9ff14cef97338d53c25337650fc36c307a3c66c46dad499a73df26e52",
-  "signature": "opFpCcoxqQsjE9Fw6irDXnXW7s0PrkMJ2VULjziLFqbqbnRt03W//gtNR7jFPlm18Drpm/Dm3SwVJfBQnJZNBA=="
+  "buildDisplay": "Build 87 (6104d13)",
+  "fullDisplay": "v1.4\nBuild 87 (6104d13)",
+  "releaseDate": "2026-12-09",
+  "changelog": "Official Release v1.4.5: Fixed Parent/Guardian phone persistence locally & in Supabase Cloud Sync, updated linked receipt titles on student rename, and protected local edits against stale cloud rollbacks.",
+  "downloadUrl": "https://github.com/mirazkhansalman/aom-app-updates/releases/download/v1.4.5/app.asar",
+  "sha256": "dc515d1e432a2391be91e27e4a7debd6e30e8ba68fb0495dab9da589b53c53a0",
+  "signature": "E7sVQjBPX+Mi4rsuMygcz63K5sCRr+mJud4WFb04N4mU7oIhuD9o+qXHJjUemW8CYIVyXAPbkeaprN0Pifk+CQ=="
 }
